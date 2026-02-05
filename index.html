@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHETHAN | BCA Student & Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-content">
+            <div class="logo">CHETHAN<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact" class="nav-btn">Hire Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">BCA Scholar | Tech Enthusiast</span>
+            <h1>Hi I am <span class="highlight">Chethan</span> <br></h1>
+            <p>I specialize in building high-performance web applications using Node.js and MySQL, turning academic logic into seamless user experiences.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="#about" class="btn secondary">My Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <div class="section-header">
+            <span class="sub-title">Expertise & Background</span>
+            <h2>The story behind the code</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-card intro">
+                <h3>My Biography</h3>
+                <p>Passionate about solving complex problems through code. Currently deep-diving into Backend Systems, Database Optimization, and modern UI architectures.</p>
+                <div class="education-info" style="margin-top: 25px;">
+                    <h4 style="color: var(--accent); font-size: 0.85rem; letter-spacing: 1px; margin-bottom: 5px;">ACADEMIC FOUNDATION</h4>
+                    <p>Bachelor of Computer Applications (BCA) | KLE | 2023 - 2026</p>
+                </div>
+            </div>
+            <div class="stats-column">
+                <div class="stat-item">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Projects Completed</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">SQL</span>
+                    <span class="stat-label">Database Expertise</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <div class="section-header">
+            <span class="sub-title">Proven Results</span>
+            <h2>Selected Works</h2>
+        </div>
+        <div id="projects-container" class="projects-grid">
+            </div>
+    </section>
+
+    <section id="contact" class="container"></section>
+        <div class="contact-card">
+            <div class="contact-text">
+                <h2>Let's connect</h2>
+                <p>Ready to start a project? Choose a platform below to reach out.</p>
+                
+                <div class="contact-options" style="margin: 30px 0; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                    <a href="mailto:chethan@gmail.com" class="contact-pill gmail">
+                        <span class="icon">📧</span> Gmail
+                    </a>
+                    <a href="https://github.com/chethanhhh" target="_blank" rel="noopener noreferrer" class="contact-pill github">
+                        <i class="fab fa-github" style="font-size: 1.2rem;"></i> GitHub
+                    </a>
+                </div>
+            </div>
+
+            <form id="contact-form">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <textarea id="message" rows="1" placeholder="Short Message" required></textarea>
+                <button type="submit" class="btn primary">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
